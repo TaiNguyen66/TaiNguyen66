@@ -15,4 +15,4 @@ Looking for a Business Analyst Intern position.
 Applying and building AI agents to automate work. Doing research and analyzing data. Playing sports.
 
 ## Contact
-Email: [phattai10062004@gmail.com]
+Email: phattai10062004@gmail.com
