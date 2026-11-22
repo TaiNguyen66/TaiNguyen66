@@ -1,16 +1,18 @@
-## Hi there 👋
+# Nguyen Phat Tai
 
-<!--
-**TaiNguyen66/TaiNguyen66** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Third-year Software Engineering student at FPT University (Japanese Bridge Engineer track).
+Looking for a Business Analyst Intern position.
 
-Here are some ideas to get you started:
+## Research
+- Paper on FR/NFR requirements classification, submitted to ICIIT 2027 (under review).
+  Code: [fr_nfr_ensemble_research](https://github.com/TaiNguyen66/fr_nfr_ensemble_research)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Project
+- Sports Center Management System, a team web system project at FPT University.
+  I worked on the frontend, business analysis, diagrams and testing.
+
+## Interests
+Applying and building AI agents to automate work. Doing research and analyzing data. Playing sports.
+
+## Contact
+Email: [phattai10062004@gmail.com]
